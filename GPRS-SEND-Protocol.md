@@ -1,6 +1,6 @@
 GPRS SEND Protocol
 ```c
-"sdata.ashx?i=%s&d=%u%02u%02u%02u%02u&t=%d&h=%d&v=%d&c=%d&p=%d",
+"sdata.ashx?i=%s&d=%u%02u%02u%02u%02u&t=%d&h=%d&v=%d&c=%d&p=%d&s=%.1f&w=%d&r=%.1f"
 ```
 
 tag | Data type   | format |Meaning | Description
