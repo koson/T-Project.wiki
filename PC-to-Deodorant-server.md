@@ -1,7 +1,5 @@
-PC to Deodorant Protocol
-```c
-"sdata.ashx?i=%s&d=%u%02u%02u%02u%02u&t=%d&h=%d&v=%d&c=%d&p=%d&s=%.1f&w=%d&r=%.1f"
-```
+#PC to Deodorant Protocol
+
 ```c
 "http://servername/updatedata.php?dt=YYYYMMDDHHmm&id=%s&s1=%d&s2=%d&s3=%d&s4=%d&ws=.2f&wd=%d
 ```
