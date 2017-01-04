@@ -8,10 +8,10 @@ tag | Data type   | format |Meaning | Description
 --- | --- | --- |--- | ---
 dt | string |  dt=%u%02u%02u%02u%02u</pre> |date time | yyyyMMddHHmm  
 id | string |  id=%s</pre> | ID | Deodorant ID 
-s1 | string |  s1=%d</pre> | VOC of Enose No.1  | 
-s2 | string |  s2=%d</pre> | VOC of Enose No.2 | 
-s3 | string |  s3=%d</pre> | VOC of Enose No.3 | 
-s4 | string |  s4=%d</pre> | VOC of Enose No.4 | 
+s1 | boolean |  s1=%d</pre> | Lamp status for Enose No.1  |  0 = Off, 1 = On
+s2 | boolean |  s2=%d</pre> | Lamp status for Enose No.1   | 0 = Off, 1 = On
+s3 | boolean |  s3=%d</pre> | Lamp status for Enose No.1   | 0 = Off, 1 = On
+s4 | boolean |  s4=%d</pre> | Lamp status for Enose No.1   | 0 = Off, 1 = On
 ws | string |  ws=%d</pre> | Wind Speed used for deodorant calculation | 
 sd | string |  wd=%.1f</pre> | Wind Direction used for deodorant calculation  | 
  
